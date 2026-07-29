@@ -1,0 +1,6 @@
+{
+  "name": "Musa Chronicles",
+  "description": "The Golden Scar Legacy - An epic cyberpunk-mythological interactive narrative RPG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
