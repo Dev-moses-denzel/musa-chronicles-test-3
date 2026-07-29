@@ -22,7 +22,11 @@ jobs:
       with:
         java-version: '17'
         distribution: 'temurin'
-        cache: 'gradle'
+
+    - name: Setup Gradle
+      uses: gradle/actions/setup-gradle@v4
+      with:
+        gradle-version: '8.7'
 
     - name: Decode Debug Keystore
       run: |
@@ -43,11 +47,6 @@ jobs:
           fi
         fi
 
-    - name: Setup Gradle
-      uses: gradle/actions/setup-gradle@v4
-      with:
-        gradle-version: '8.7'
-
     - name: Build Debug APK
       run: |
         if [ -f "./gradlew" ]; then
@@ -64,4 +63,6 @@ jobs:
         name: MusaChronicles-Debug-APK
         path: app/build/outputs/apk/debug/*.apk
         if-no-files-found: warn
+
+
 
